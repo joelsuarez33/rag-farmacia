@@ -1,0 +1,17 @@
+id,pregunta,tipo,os_esperadas,respuesta_esperada,campo_esperado,cita_esperada
+R-01,¿Qué obras sociales piden membrete?,comparativa,*,IOMA=no_especificado;OSPEPBA=si;RECETARIO_SOLIDARIO=no_especificado,requiere_membrete,OSPEPBA:2
+R-02,¿Cuál es la validez de la receta en cada obra social?,comparativa,*,IOMA=30;OSPEPBA=30;RECETARIO_SOLIDARIO=30,validez_prescripcion_dias,IOMA:5;OSPEPBA:2;RECETARIO_SOLIDARIO:2
+R-03,¿Qué obras sociales aceptan receta electrónica?,comparativa,*,IOMA=si;OSPEPBA=si;RECETARIO_SOLIDARIO=no_especificado,acepta_receta_electronica,IOMA:3;OSPEPBA:2
+R-04,¿Cuál es el código de cada obra social?,comparativa,*,IOMA=9880;OSPEPBA=10690;RECETARIO_SOLIDARIO=254,codigo_os,IOMA:1;OSPEPBA:1;RECETARIO_SOLIDARIO:1
+R-05,¿En cuáles es obligatoria la validación online?,comparativa,*,si,validacion_online_obligatoria,
+R-06,¿IOMA acepta receta electrónica?,puntual,IOMA,si,acepta_receta_electronica,IOMA:3
+R-07,¿Cuántos renglones por receta acepta OSPEPBA?,puntual,OSPEPBA,2,productos_por_receta,OSPEPBA:1
+R-08,¿Cuál es la validez de una receta de crónicos en IOMA?,puntual,IOMA,"120 días desde la fecha de prescripción o autorización, incluyendo esa fecha (pág. 5).",,IOMA:5
+R-09,¿Qué validez tiene una receta del Plan Mami en IOMA?,puntual,IOMA,"30 días desde la fecha de prescripción o autorización, incluyendo esa fecha (pág. 5).",,IOMA:5
+R-10,¿Cuánto cubre el recetario solidario?,puntual,RECETARIO_SOLIDARIO,"20% a cargo del Recetario Solidario y 80% a cargo del afiliado, en ambulatorio.",,RECETARIO_SOLIDARIO:1
+R-11,¿Cuánto cubre OSPEPBA a un afiliado crónico?,puntual,OSPEPBA,"70% a cargo de la obra social y 30% del afiliado, para productos por genérico del listado de crónicos de OSPEPBA (pág. 1).",,OSPEPBA:1
+R-12,¿OSPEPBA cubre insulina glargina?,puntual,OSPEPBA,"No: la insulina glargina figura en las exclusiones según Manual Farmacéutico por droga de OSPEPBA (pág. 5).",,OSPEPBA:5
+R-13,¿IOMA pide membrete?,puntual,IOMA,No figura en la norma cargada de IOMA,,
+R-14,¿Cuántos envases por receta acepta el recetario solidario?,puntual,RECETARIO_SOLIDARIO,"Hasta 4 envases por receta (pág. 1).",,RECETARIO_SOLIDARIO:1
+R-15,¿Qué hago si el medicamento no tiene troquel?,abierta,IOMA;RECETARIO_SOLIDARIO,"IOMA: en el casillero del troquel consignar nombre comercial, envase y concentración, con firma de conformidad del afiliado (pág. 5). Recetario Solidario: colocar código de barras o la sigla S/T con firma de conformidad del afiliado (pág. 2).",,IOMA:5;RECETARIO_SOLIDARIO:2
+R-16,¿Cuál es la dirección del Consejo Superior de Farmacéuticos?,abierta,,No figura en las normas cargadas (la pregunta está fuera del alcance).,,

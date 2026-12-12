@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-farmacia"
+version = "0.1.0"
+description = "RAG local de normas de dispensa por obra social (demo)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.75",
+    "python-dotenv>=1.0",
+    "pydantic>=2.6",
+    "docling>=2.30",
+    "sentence-transformers>=3.0",
+    "chromadb>=0.5",
+    "rapidfuzz>=3.6",
+    "pyyaml>=6.0",
+    "typer>=0.12",
+    "rich>=13.0",
+    "pandas>=2.1",
+    "openpyxl>=3.1",
+    "streamlit>=1.40",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pre-commit>=3.6",
+    "reportlab>=4.0",
+]
+
+[project.scripts]
+rag-farmacia = "rag_farmacia.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

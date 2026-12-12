@@ -1,0 +1,22 @@
+# Secretos
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Datos generados / privados
+data/processed/
+data/chroma/
+data/app.db
+data/comparativa.xlsx
+data/pdfs/*.pdf
+eval/reports/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/

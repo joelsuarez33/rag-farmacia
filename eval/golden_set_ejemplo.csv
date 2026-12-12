@@ -1,0 +1,7 @@
+id,pregunta,tipo,os_esperadas,respuesta_esperada,campo_esperado,cita_esperada
+EJEMPLO-01,¿Qué obras sociales piden membrete?,comparativa,*,OS_ALFA=si;OS_BETA=no;OS_GAMMA=condicional,requiere_membrete,OS_ALFA:1;OS_GAMMA:1
+EJEMPLO-02,¿Qué validez tiene la receta en cada una?,comparativa,*,OS_ALFA=30;OS_BETA=60;OS_GAMMA=30,validez_prescripcion_dias,OS_BETA:1
+EJEMPLO-03,¿OS Alfa acepta receta electrónica?,puntual,OS_ALFA,si,acepta_receta_electronica,OS_ALFA:1
+EJEMPLO-04,¿Qué exclusiones tiene la obra social Gamma?,puntual,OS_GAMMA,No figura en la norma cargada de OS_GAMMA,,
+EJEMPLO-05,¿Hay alguna norma que hable de la dispensa de insulinas?,abierta,OS_BETA,"Sí, OS_BETA cubre insulinas al 100% con validación online previa (pág. 3).",,OS_BETA:3
+EJEMPLO-06,¿Cómo se procede si el troquel está dañado?,abierta,OS_ALFA,"En OS_ALFA se adjunta el código de barras del envase y una nota firmada por el farmacéutico (pág. 2).",,OS_ALFA:2

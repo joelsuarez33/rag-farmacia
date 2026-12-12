@@ -1,0 +1,19 @@
+# Alias por obra social. La clave es el os_id = nombre del PDF sin extensión.
+# Se comparan sin mayúsculas ni tildes, con fuzzy match (FUZZY_THRESHOLD).
+# El os_id siempre cuenta como alias. Alias de 3 letras o menos: solo coincidencia exacta.
+
+# --- Obras sociales ficticias de ejemplo (PDFs de demo generados por scripts/generar_pdfs_ejemplo.py)
+OS_ALFA: [alfa, obra social alfa, os alfa]
+OS_BETA: [beta, obra social beta, os beta]
+OS_GAMMA: [gamma, obra social gamma, os gamma]
+
+# --- Ejemplos reales (agregá o editá según los PDFs que cargues)
+IOMA: [ioma, instituto obra medico asistencial]
+PAMI: [pami, inssjp, instituto nacional de servicios sociales para jubilados y pensionados]
+OSDE: [osde]
+SWISS_MEDICAL: [swiss medical, swiss]
+GALENO: [galeno]
+OSECAC: [osecac]
+OSPRERA: [osprera]
+OSPEPBA: [ospepba, obra social del personal de escribanias de la provincia de buenos aires, escribanias]
+RECETARIO_SOLIDARIO: [recetario solidario, solidario]

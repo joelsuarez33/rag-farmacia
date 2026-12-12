@@ -1,0 +1,9 @@
+# Dependencias del deploy liviano (Streamlit Cloud, RETRIEVAL_MODE=full): sin torch, docling ni Chroma.
+# Para desarrollo e ingesta se usa pyproject.toml: pip install -e ".[dev]"
+streamlit==1.67.0
+anthropic==2.10.0
+pandas==3.1.1
+pydantic==2.14.3
+python-dotenv==1.2.4
+PyYAML==6.0.3
+RapidFuzz==3.14.6
